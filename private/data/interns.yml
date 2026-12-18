@@ -9,6 +9,9 @@
   affiliation: U of Notre Dame
   affiliation_full: University of Notre Dame
   portrait: "smhong.jpg"
+  cv_detail:
+    degree: "CS PhD student"
+    topic: "Mentoring research internship."
 -
   periods:
   -
@@ -20,6 +23,10 @@
   affiliation: U of Michigan
   affiliation_full: University of Michigan, Ann Arbor
   portrait: "ybchoi.jpg"
+  publication: [Seneca-CHI27]
+  cv_detail:
+    degree: "CS PhD student"
+    topic: "Mentoring research internship."
 -
   periods:
   -
@@ -31,6 +38,10 @@
   affiliation: U of Michigan
   affiliation_full: University of Michigan, Ann Arbor
   portrait: "yjcha.jpg"
+  publication: [DOMO-CHI27]
+  cv_detail:
+    degree: "iSchool PhD student"
+    topic: "Mentoring research internship."
 -
   periods:
   -
@@ -42,7 +53,7 @@
   affiliation: POSTECH
   affiliation_full: POSTECH
   portrait: "jelee.jpg"
-  publication: [AutiHero-arXiv26]
+  publication: [AutiHero-CHI27]
   cv_detail:
     degree: "CS PhD student"
     topic: "Mentoring research internship."
