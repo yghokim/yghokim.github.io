@@ -61,7 +61,7 @@ export const InternshipOpeningView = ({
             <ChevronRightIcon className={twMerge("h-5 w-5 text-gray-500 transition-transform", (hashIndex === i) ? "rotate-90" : null)} />
             <div className="flex items-baseline gap-x-2">
                 <span className={twMerge("text-lg font-semibold", opening.open !== true ? 'text-gray-400' : null)}>{opening.title}</span>
-                <Tag color={opening.open === true ? "processing" : "error"} className={opening.open === true ? "animate-bounce": ""}>
+                <Tag variant="outlined" color={opening.open === true ? "processing" : "error"} className={opening.open === true ? "animate-bounce": ""}>
                 {opening.open === true ? "Open!" : "Closed"}
                 </Tag>
             </div>
