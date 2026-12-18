@@ -396,6 +396,8 @@ publication_venue_meta:
   # `full_name` is the formal venue name for CV display.
   # `acceptance_rate` is shown in parentheses.
 
+  ACM CHI 2027:
+    full_name: "Proc. ACM CHI Conference on Human Factors in Computing Systems"
   ACM CHI 2026:
     full_name: "Proc. ACM CHI Conference on Human Factors in Computing Systems"
     acceptance_rate: "25.3%"

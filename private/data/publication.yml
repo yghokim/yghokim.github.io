@@ -1,10 +1,10 @@
 ---
-  updated: 2026-11
+  updated: 2026-12
   affiliation_years:
     - 
       affiliation: "NAVER AI"
       year_start: 2023
-      year_end: 2026
+      year_end: 2027
     -
       affiliation: "UMD"
       year_start: 2021
@@ -15,24 +15,62 @@
       year_end: 2020
 
   store:
-    Archived Preprints:
+    Peer-reviewed Conferences and Journals:
       -
-        key: AutiHero-arXiv26
-        year: 2026
-        month: 9
+        key: DOMO-CHI27
+        year: 2027
+        month: 5
+        selected: true
+        primary: true
+        type: full
+        title: "DOMO: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection"
+        authors: [+Yoon Jeong Cha, Sang Won Lee, Sun Young Park, Kyungah Lee, Young-Ho Kim]
+        venue: ACM CHI 2027
+
+      -
+        key: AutiHero-CHI27
+        year: 2027
+        month: 5
         selected: true
         primary: true
         type: full
         title: "AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children"
-        authors: [+Jungeun Lee, Kyungah Lee, Inseok Hwang, SoHyun Park, Young-Ho Kim]
-        venue: Nonarchival preprint
-        pdf: lee-autihero-2026.pdf
+        authors: [+Jungeun Lee, Inseok Hwang, Kyungah Lee, Dasom Choi, SoHyun Park, Young-Ho Kim]
+        venue: ACM CHI 2027
         thumbnail: autihero/autihero-square-thumb.mp4
-        links:
-          -
-            label: arXiv
-            url: https://arxiv.org/abs/2509.17608
-    Peer-reviewed Conferences and Journals:
+
+      -
+        key: Seneca-CHI27
+        year: 2027
+        month: 5
+        selected: true
+        primary: true
+        type: full
+        title: "Seneca: Understanding User Recognition and Control of AI Memory in Message Composition for Older Adults"
+        authors: [+Yubin Choi, Migyeong Yang, SoHyun Park, Q. Vera Liao, Young-Ho Kim]
+        venue: ACM CHI 2027
+        
+      -
+        key: CGMBeyondDiabetes-CHI27
+        year: 2027
+        month: 5
+        selected: false
+        primary: false
+        type: full
+        title: "Making Sense of Continuous Glucose Monitoring Beyond Diabetes: Understanding User Practices, Interface Design, and Clinical Perspectives"
+        authors: [Book Sadprasid, Emran Poh, Young-Ho Kim, Khai N. Truong, Fanny Chevalier]
+        venue: ACM CHI 2027
+      -
+        key: ConversationDependence-CHI27
+        year: 2027
+        month: 5
+        selected: false
+        primary: false
+        type: full
+        title: "Does Conversation Drive Dependence?: The Effects of Conversational AI on Human Decision-Making in Complex Social Judgments"
+        authors: [Gurjeevan Parmar, Harsh Kalyani, Young-Ho Kim, Anastasia Kuzminykh, Sharon A. Ferguson]
+        venue: ACM CHI 2027
+
       -
         key: MAESTRO-UIST26
         year: 2026
