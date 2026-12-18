@@ -16,8 +16,6 @@ export const InternshipOpeningView = ({
 }) => {
   const [hash, setHash] = useState<string | undefined>(undefined);
 
-  const [hashIndex, setHashIndex] = useState<number | undefined>(undefined);
-
   useEffect(() => {
     const onHashChange = () => {
       setHash(window.location.hash?.substring(1));
@@ -34,14 +32,10 @@ export const InternshipOpeningView = ({
     };
   }, []);
 
-  useEffect(() => {
-    if (hash != null) {
-      const index = program.openings.findIndex(
-        (o) => encodeTitleToHash(o.title) === hash
-      );
-      setHashIndex(index >= 0 ? index : undefined);
-    }
-  }, [hash, program]);
+  const hashIndexFound = hash != null
+    ? program.openings.findIndex((o) => encodeTitleToHash(o.title) === hash)
+    : -1;
+  const hashIndex = hashIndexFound >= 0 ? hashIndexFound : undefined;
 
   return (
     <div>

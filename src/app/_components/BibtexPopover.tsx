@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useState } from "react"
+import React, { useState } from "react"
 import * as Popover from '@radix-ui/react-popover';
 import { LinkTag } from "./PublicationTag";
 import { useCopyToClipboard } from "@uidotdev/usehooks";
@@ -14,10 +14,13 @@ export const BibTeXPopover = (props: {
 
     const [, copyToClipboard] = useCopyToClipboard();
 
-    useEffect(()=>{
+    // Reset popover state when the BibTeX changes (adjusting state during render, not in an effect).
+    const [prevBibtex, setPrevBibtex] = useState<string>(props.bibtex)
+    if(prevBibtex !== props.bibtex){
+        setPrevBibtex(props.bibtex)
         setIsBibTeXPopoverOpen(false)
         setIsCopied(false)
-    }, [props.bibtex])
+    }
 
     return <Popover.Root defaultOpen={false} open={isBibTeXPopoverOpen} onOpenChange={(open) => {
         setIsBibTeXPopoverOpen(open)
