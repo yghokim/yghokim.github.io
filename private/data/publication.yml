@@ -26,6 +26,11 @@
         title: "DOMO: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection"
         authors: [+Yoon Jeong Cha, Sang Won Lee, Sun Young Park, Kyungah Lee, Young-Ho Kim]
         venue: ACM CHI 2027
+        pdf: cha-domo-chi27.pdf
+        links:
+          -
+            label: arXiv
+            url: https://arxiv.org/abs/2612.40436
 
       -
         key: AutiHero-CHI27
