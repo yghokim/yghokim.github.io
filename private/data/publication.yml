@@ -43,6 +43,10 @@
         authors: [+Jungeun Lee, Inseok Hwang, Kyungah Lee, Dasom Choi, SoHyun Park, Young-Ho Kim]
         venue: ACM CHI 2027
         thumbnail: autihero/autihero-square-thumb.mp4
+        links:
+          -
+            label: Demo video
+            url: https://youtu.be/sh-oQzPp2Yw
 
       -
         key: Seneca-CHI27
@@ -54,7 +58,10 @@
         title: "Seneca: Understanding User Recognition and Control of AI Memory in Message Composition for Older Adults"
         authors: [+Yubin Choi, Migyeong Yang, SoHyun Park, Q. Vera Liao, Young-Ho Kim]
         venue: ACM CHI 2027
-        
+        links:
+          -
+            label: Demo video
+            url: https://youtu.be/UzFqh2IO0zQ
       -
         key: CGMBeyondDiabetes-CHI27
         year: 2027
