@@ -27,6 +27,7 @@
         authors: [+Yoon Jeong Cha, Sang Won Lee, Sun Young Park, Kyungah Lee, Young-Ho Kim]
         venue: ACM CHI 2027
         pdf: cha-domo-chi27.pdf
+        thumbnail: domo/domo-square-thumb.mp4
         links:
           -
             label: arXiv
@@ -34,6 +35,8 @@
           -
             label: Demo video
             url: https://youtu.be/BF60MrciXgc
+        featured:
+          video: domo-demo-loop.mp4
 
       -
         key: AutiHero-CHI27
@@ -61,10 +64,13 @@
         title: "Seneca: Understanding User Recognition and Control of AI Memory in Message Composition for Older Adults"
         authors: [+Yubin Choi, Migyeong Yang, SoHyun Park, Q. Vera Liao, Young-Ho Kim]
         venue: ACM CHI 2027
+        thumbnail: seneca/seneca-square-thumb.mp4
         links:
           -
             label: Demo video
             url: https://youtu.be/UzFqh2IO0zQ
+        featured:
+          video: seneca-demo-loop.mp4
       -
         key: CGMBeyondDiabetes-CHI27
         year: 2027
