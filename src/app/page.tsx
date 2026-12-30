@@ -8,7 +8,6 @@ import { useMemo } from "react";
 import { format, parse } from "date-fns"
 import { marked } from 'marked'
 import sortArray from 'sort-array'
-import { PaperDiagram } from "./_components/PaperDiagram";
 import { VideoReel } from "./_components/VideoReel";
 import { koreanFont } from "./_lib/fonts";
 import { PublicationView } from "./_components/PublicationView";
@@ -153,12 +152,6 @@ export default function Page() {
         <div className="markdown-content" dangerouslySetInnerHTML={introductionMarkdownText}/>
 
         <BioView side={false} className='md:hidden'/>
-
-        <SubTitle title="Research Area" size="large" />
-        {
-          <PaperDiagram publications={selectedPublication}/>
-        }
-
 
         <SubTitle title="Selected Publication" size="large" noLine={true}>
           <LinkWithIcon url='/publication' label="All Publication" align="right" target={"_self"} />
