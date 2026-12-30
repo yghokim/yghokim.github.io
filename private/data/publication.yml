@@ -31,6 +31,9 @@
           -
             label: arXiv
             url: https://arxiv.org/abs/2612.40436
+          -
+            label: Demo video
+            url: https://youtu.be/BF60MrciXgc
 
       -
         key: AutiHero-CHI27
