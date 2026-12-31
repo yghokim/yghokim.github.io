@@ -49,6 +49,7 @@
         authors: [+Jungeun Lee, Inseok Hwang, Kyungah Lee, Dasom Choi, SoHyun Park, Young-Ho Kim]
         venue: ACM CHI 2027
         thumbnail: autihero/autihero-square-thumb.mp4
+        pdf: autihero-lee-chi27.pdf
         links:
           -
             label: Demo video
