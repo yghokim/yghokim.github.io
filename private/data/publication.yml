@@ -54,6 +54,8 @@
           -
             label: Demo video
             url: https://youtu.be/sh-oQzPp2Yw
+        featured:
+          video: autihero-demo-loop.mp4
 
       -
         key: Seneca-CHI27
@@ -211,6 +213,8 @@
           -
             label: GitHub
             url: https://github.com/naver-ai/autiverse-monorepo
+        featured:
+          video: autiverse-demo-loop.mp4
       -
         key: LingoQ-CHI26
         year: 2026
@@ -254,6 +258,8 @@
           -
             label: GitHub
             url: https://github.com/naver-ai/lingoque-monorepo
+        featured:
+          video: lingoq-demo-loop.mp4
       
       -
         key: Pitch2-CHI26
