@@ -52,6 +52,9 @@
         pdf: autihero-lee-chi27.pdf
         links:
           -
+            label: arXiv
+            url: https://arxiv.org/abs/2509.17608
+          -
             label: Demo video
             url: https://youtu.be/sh-oQzPp2Yw
         featured:
